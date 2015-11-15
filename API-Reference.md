@@ -1,7 +1,7 @@
 # API Reference
 
 ## Define Grammar
-defined in 'maitreya/grammar'
+_defined in 'maitreya/grammar'_
 
 #### `defineGrammar(name?, func)`
 Define a grammar. You can call`def`, `ref` and parser combinators in func to describe the grammar.
@@ -14,7 +14,7 @@ Action signature is `action(elements)`. Return `reject(error)` to reject, otherw
 Reference the nonterminal by id.
 
 ## Parser Combinators
-defined in 'maitreya/grammar'
+_defined in 'maitreya/grammar'_
 
 #### `any`
 Accept any terminal.
@@ -39,8 +39,9 @@ Optional accept symbol. When given symbol is not accepted, result is null.
 Accept sequence of symbols separated by sepSymbol. Result is an array of symbol.
 
 ## Interpretation
+_defined in 'maitreya/interpret'_
 
-#### `GLRParser(grammar, tokenToTerminal?)`
+#### `new GLRParser(grammar, tokenToTerminal?)`
 Create a GLRParser instance with given grammar. 
 Optional pass a tokenToTerminal function to transform a token to the terminal grammar used.
 
