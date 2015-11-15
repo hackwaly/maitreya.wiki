@@ -13,7 +13,7 @@ Action signature is `action(elements)`. Return `reject(error)` to reject, otherw
 #### `ref(id)`
 Reference the nonterminal by id.
 
-### `reject(error)`
+#### `reject(error)`
 Reject with error in an action.
 
 ## Parser Combinators
