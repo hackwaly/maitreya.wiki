@@ -3,35 +3,35 @@
 ## Define Grammar
 defined in 'maitreya/grammar'
 
-#### defineGrammar(name?, func)
+#### `defineGrammar(name?, func)`
 
-#### def(id, symbols, action)
+#### `def(id, symbols, action)`
 
-#### ref(id)
+#### `ref(id)`
 
 ## Parser Combinators
 defined in 'maitreya/grammar'
 
-#### any
+#### `any`
 
-#### bind(symbolOrSymbols, action)
+#### `bind(symbolOrSymbols, action)`
 
-#### choice(...symbols)
+#### `choice(...symbols)`
 
-#### many(symbol)
+#### `many(symbol)`
 
-#### many1(symbol)
+#### `many1(symbol)`
 
-#### optional(symbol)
+#### `optional(symbol)`
 
-#### sepBy(symbol, sepSymbol)
+#### `sepBy(symbol, sepSymbol)`
 
 ## Interpretation
 
-#### GLRParser(grammar)
+#### `GLRParser(grammar)`
 
-#### GLRParser#feed(stream)
+#### `GLRParser#feed(stream)`
 
-#### GLRParser#results
+#### `GLRParser#results`
 
 ## Code Generation
