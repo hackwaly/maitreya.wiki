@@ -39,7 +39,7 @@ Accept one more symbol.
 Optional accept symbol. When given symbol is not accepted, result is null.
 
 #### `sepBy(symbol, sepSymbol)`
-Accept sequence of symbols separated by sepSymbol. Result is an array of symbol.
+Accept sequence of symbols separated by sepSymbol. Result do not contain sepSymbol reduced result.
 
 ## Interpretation
 _defined in 'maitreya/interpret'_
