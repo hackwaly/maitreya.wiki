@@ -13,14 +13,14 @@ Action signature is `action(elements)`. Return `reject(error)` to reject, otherw
 #### `ref(id)`
 Reference the nonterminal by id.
 
+#### `any`
+Accept any terminal.
+
 #### `reject(error)`
 Reject with error in an action.
 
 ## Parser Combinators
 _defined in 'maitreya/grammar'_
-
-#### `any`
-Accept any terminal.
 
 #### `bind(symbolOrSymbols, action)`
 Bind an action to target symbol or sequence of symbols.
