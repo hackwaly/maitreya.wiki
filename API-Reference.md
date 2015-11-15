@@ -44,7 +44,7 @@ Accept sequence of symbols separated by sepSymbol. Result do not contain sepSymb
 #### `string(literal)`
 Accept a string. In other word, Accept a sequence of characters. Result is the string.
 
-### `regex(regexp)`
+#### `regex(regexp)`
 Accept a character which match the given regexp.
 
 ## Interpretation
