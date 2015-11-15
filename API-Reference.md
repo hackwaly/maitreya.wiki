@@ -4,34 +4,50 @@
 defined in 'maitreya/grammar'
 
 #### `defineGrammar(name?, func)`
+Define a grammar. You can call`def`, `ref` and parser combinators in func to describe the grammar.
 
-#### `def(id, symbols, action)`
+#### `def(id, symbols, action?)`
+Define a production with nonterminal id, sequence of symbol and an opional reduce action.
+Action signature is `action(elements)`. Return `reject(error)` to reject, otherwise return a reduced result.
 
 #### `ref(id)`
+Reference the nonterminal by id.
 
 ## Parser Combinators
 defined in 'maitreya/grammar'
 
 #### `any`
+Accept any terminal.
 
 #### `bind(symbolOrSymbols, action)`
+Bind an action to target symbol or sequence of symbols.
+Action signature is `action(element)`. Return `reject(error)` to reject, otherwise return a reduced result.
 
 #### `choice(...symbols)`
+Accept one of the symbols.
 
 #### `many(symbol)`
+Accept zero more symbols.
 
 #### `many1(symbol)`
+Accept one more symbols.
 
 #### `optional(symbol)`
+Optional accept symbol. When given symbol is not accepted, result is null.
 
 #### `sepBy(symbol, sepSymbol)`
+Accept sequence of symbols separated by sepSymbol. Result is an array of symbol.
 
 ## Interpretation
 
-#### `GLRParser(grammar)`
+#### `GLRParser(grammar, tokenToTerminal?)`
+Create a GLRParser instance with given grammar. 
+Optional pass a tokenToTerminal function to transform a token to the terminal grammar used.
 
 #### `GLRParser#feed(stream)`
+Feed token stream to parser. Any iterable object is able to be used as stream.
 
 #### `GLRParser#results`
+The results which GLRParser produced. Note this is an array of results of all the accepted cases.
 
 ## Code Generation
