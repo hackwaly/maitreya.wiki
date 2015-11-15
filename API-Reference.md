@@ -30,10 +30,10 @@ Action signature is `action(element)`. Return `reject(error)` to reject, otherwi
 Accept one of the symbols.
 
 #### `many(symbol)`
-Accept zero more symbols.
+Accept zero more symbol.
 
 #### `many1(symbol)`
-Accept one more symbols.
+Accept one more symbol.
 
 #### `optional(symbol)`
 Optional accept symbol. When given symbol is not accepted, result is null.
