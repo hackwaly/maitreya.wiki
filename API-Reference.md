@@ -46,7 +46,7 @@ _defined in 'maitreya/interpret'_
 
 #### `new GLRParser(grammar, tokenToTerminal?)`
 Create a GLRParser instance with given grammar. 
-Optional pass a tokenToTerminal function to transform a token to the terminal grammar used.
+Optional pass a tokenToTerminal function to specify how to transform a token to the terminal grammar used.
 
 #### `GLRParser#feed(stream)`
 Feed token stream to parser. Any iterable object is able to be used as stream.
