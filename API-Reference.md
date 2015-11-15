@@ -41,6 +41,12 @@ Optional accept symbol. When given symbol is not accepted, result is null.
 #### `sepBy(symbol, sepSymbol)`
 Accept sequence of symbols separated by sepSymbol. Result do not contain sepSymbol reduced result.
 
+#### `string(literal)`
+Accept a string. In other word, Accept a sequence of characters. Result is the string.
+
+### `regex(regexp)`
+Accept a character which match the given regexp.
+
 ## Interpretation
 _defined in 'maitreya/interpret'_
 
