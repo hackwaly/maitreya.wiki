@@ -13,6 +13,9 @@ Action signature is `action(elements)`. Return `reject(error)` to reject, otherw
 #### `ref(id)`
 Reference the nonterminal by id.
 
+### `reject(error)`
+Reject with error in an action.
+
 ## Parser Combinators
 _defined in 'maitreya/grammar'_
 
@@ -50,5 +53,9 @@ Feed token stream to parser. Any iterable object is able to be used as stream.
 
 #### `GLRParser#results`
 The results which GLRParser produced. Note this is an array of results of all the accepted cases.
+
+#### `GLRParser#errors`
+When parse failed, the errors is produced. 
+It will contain the errors you rejected by call `reject(error)` while parser is going to be failed.
 
 ## Code Generation
