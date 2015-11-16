@@ -26,6 +26,9 @@ _defined in 'maitreya/grammar'_
 Bind an action to target symbol or sequence of symbols.
 Action signature is `action(element)`. Return `reject(error)` to reject, otherwise return a reduced result.
 
+#### `skip(symbol)`
+Skip the result of symbol
+
 #### `choice(...symbols)`
 Accept one of the symbols.
 
@@ -46,6 +49,12 @@ Accept a string. In other word, Accept a sequence of characters. Result is the s
 
 #### `regex(regexp)`
 Accept a character which match the given regexp.
+
+#### `struct(symbols)`
+Build struct result based on symbols described.
+
+#### `field(key, symbol)`
+Describe the result as a field of struct.
 
 ## Interpretation
 _defined in 'maitreya/interpret'_
