@@ -6,8 +6,8 @@ _defined in 'maitreya/grammar'_
 #### `defineGrammar(name?, func)`
 Define a grammar. You can call`def`, `ref` and parser combinators in func to describe the grammar.
 
-#### `def(id, symbols, action?)`
-Define a production with nonterminal id, sequence of symbol and an opional reduce action.
+#### `def(id, symbolOrSymbols, action?)`
+Define a production with nonterminal id, a symbol or a sequence of symbol and an opional reduce action.
 Action signature is `action(elements)`. Return `reject(error)` to reject, otherwise return a reduced result.
 
 #### `ref(id)`
