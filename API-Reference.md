@@ -53,8 +53,8 @@ Accept a string. In other word, Accept a sequence of characters. Result is the s
 #### `regex(regexp)`
 Accept a character which match the given regexp.
 
-#### `struct(symbols)`
-Build struct result based on symbols described.
+#### `struct(class_?, symbols)`
+Build struct of class_ as result based on symbols described.
 
 #### `field(key, symbol)`
 Describe the result as a field of struct.
