@@ -29,6 +29,9 @@ Action signature is `action(element)`. Return `reject(error)` to reject, otherwi
 #### `skip(symbol)`
 Skip the result of symbol
 
+#### `position()`
+Return current token index as result.
+
 #### `choice(...symbols)`
 Accept one of the symbols.
 
